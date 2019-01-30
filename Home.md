@@ -1,38 +1,42 @@
 
-* Book/Video courses
-     * Pivotal Certified Professional Spring Developer
-        * Chapter 2 Bean LifeCycle and Configuration
-             * https://www.pluralsight.com/courses/spring-fundamentals
-             * https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t
-        * Chapter 3 Testing Spring Applications
-             * https://www.pluralsight.com/courses/effective-testing-with-spring
-        * Chapter 4 Aspect Oriented Programming
-             * https://app.pluralsight.com/library/courses/aspect-oriented-programming-spring-aspectj/table-of-contents
-        * Chapter 5 
-             * Data Access
-                 * https://www.pluralsight.com/courses/building-applications-spring-jdbc
-             * Data JPA
-                 * https://www.pluralsight.com/courses/spring-data-jpa-getting-started  
-                 * https://learning.oreilly.com/videos/spring-data-for/9781771375924   
-        * Chapter 6 
-             * Spring Web
-                 * https://www.pluralsight.com/courses/architecting-web-applications-spring
-                 * https://www.pluralsight.com/courses/spring-mvc4-introduction
-                 * https://www.pluralsight.com/courses/build-web-app-spring-mvc-hibernate-bootstrap-rest-service
-             * Spring Security 
-                 * https://www.safaribooksonline.com/videos/secure-your-spring-based/9781787289123/
-                 * https://learning.oreilly.com/videos/spring-security/9780135415054/
-             * Spring Boot
-                 * https://www.pluralsight.com/courses/microservices-big-picture
-                 * https://www.pluralsight.com/courses/microservices-architecture
-                 * https://www.pluralsight.com/courses/spring-boot-first-application
-                 * https://www.pluralsight.com/courses/spring-boot-efficient-development-configuration-deployment
-        * Chapter 7 
-             * https://learning.oreilly.com/library/view/spring-in-action/9781617291203/kindle_split_031.html
-        * Chapter 8 Spring Microservices with Spring Cloud
-             * https://www.pluralsight.com/courses/spring-cloud-fundamentals
-             * https://learning.oreilly.com/videos/building-microservices-with/9781491977101
-             * https://learning.oreilly.com/videos/master-microservices-with/9781789132779
+* Pivotal Certified Professional Spring Developer
+    * Chapter 2 Bean LifeCycle and Configuration
+         * https://www.pluralsight.com/courses/spring-fundamentals
+         * https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t
+    * Chapter 3 Testing Spring Applications
+         * https://www.pluralsight.com/courses/effective-testing-with-spring
+    * Chapter 4 Aspect Oriented Programming
+         * https://app.pluralsight.com/library/courses/aspect-oriented-programming-spring-aspectj/table-of-contents
+    * Chapter 5 
+         * Data Access
+             * https://www.pluralsight.com/courses/building-applications-spring-jdbc
+         * Data JPA
+             * https://www.pluralsight.com/courses/spring-data-jpa-getting-started  
+             * https://learning.oreilly.com/videos/spring-data-for/9781771375924   
+    * Chapter 6 
+         * Spring Web
+             * https://www.pluralsight.com/courses/architecting-web-applications-spring
+             * https://www.pluralsight.com/courses/spring-mvc4-introduction
+             * https://www.pluralsight.com/courses/build-web-app-spring-mvc-hibernate-bootstrap-rest-service
+         * Spring Security 
+             * https://www.safaribooksonline.com/videos/secure-your-spring-based/9781787289123/
+             * https://learning.oreilly.com/videos/spring-security/9780135415054/
+         * Spring Boot
+             * https://www.pluralsight.com/courses/microservices-big-picture
+             * https://www.pluralsight.com/courses/microservices-architecture
+             * https://www.pluralsight.com/courses/spring-boot-first-application
+             * https://www.pluralsight.com/courses/spring-boot-efficient-development-configuration-deployment
+    * Chapter 7 
+         * https://learning.oreilly.com/library/view/spring-in-action/9781617291203/kindle_split_031.html
+    * Chapter 8 Spring Microservices with Spring Cloud
+         * https://www.pluralsight.com/courses/spring-cloud-fundamentals
+         * https://learning.oreilly.com/videos/building-microservices-with/9781491977101
+         * https://learning.oreilly.com/videos/master-microservices-with/9781789132779
 
+* Videos
+     * https://learning.oreilly.com/videos/spring-framework-interview/9781788992909
+     * https://www.pluralsight.com/courses/whats-new-spring-5
+     * https://www.youtube.com/watch?v=BmBr5diz8WA&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=3&t=1s
+     * https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s
 
    
