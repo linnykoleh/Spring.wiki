@@ -1,5 +1,5 @@
 * [https://pivotal.io/training/certification](https://pivotal.io/training/certification)
-* Pivotal Certified Professional Spring Developer
+* Book: [Pivotal Certified Professional Spring Developer Exam](https://www.amazon.com/Pivotal-Certified-Professional-Spring-Developer-ebook/dp/B01MS0JSML)
     * Chapter 2 Bean LifeCycle and Configuration
          * https://www.pluralsight.com/courses/spring-fundamentals
          * https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t
