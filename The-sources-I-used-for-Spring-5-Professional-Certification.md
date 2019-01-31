@@ -20,12 +20,12 @@
              * [Secure Your Spring-Based Applications](https://www.safaribooksonline.com/videos/secure-your-spring-based/9781787289123/)
              * [Spring Security Josh Long / Robert Winch](https://learning.oreilly.com/videos/spring-security/9780135415054/)
          * Spring Boot
-             * https://www.pluralsight.com/courses/microservices-big-picture
-             * https://www.pluralsight.com/courses/microservices-architecture
-             * https://www.pluralsight.com/courses/spring-boot-first-application
-             * https://www.pluralsight.com/courses/spring-boot-efficient-development-configuration-deployment
+             * [Microservices: The Big Picture](https://www.pluralsight.com/courses/microservices-big-picture)
+             * [ Microservices Architecture ](https://www.pluralsight.com/courses/microservices-architecture)
+             * [Creating Your First Spring Boot Application](https://www.pluralsight.com/courses/spring-boot-first-application)
+             * [Spring Boot: Efficient Development, Configuration, and Deployment](https://www.pluralsight.com/courses/spring-boot-efficient-development-configuration-deployment)
     * Chapter 7 Spring Advanced Topics
-         * https://learning.oreilly.com/library/view/spring-in-action/9781617291203/kindle_split_031.html
+         * [Spring JMX](https://learning.oreilly.com/library/view/spring-in-action/9781617291203/kindle_split_031.html)
     * Chapter 8 Spring Microservices with Spring Cloud
          * https://www.pluralsight.com/courses/spring-cloud-fundamentals
          * https://learning.oreilly.com/videos/building-microservices-with/9781491977101
