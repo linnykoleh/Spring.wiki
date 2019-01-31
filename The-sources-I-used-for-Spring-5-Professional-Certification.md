@@ -27,9 +27,9 @@
     * Chapter 7 Spring Advanced Topics
          * [Spring JMX](https://learning.oreilly.com/library/view/spring-in-action/9781617291203/kindle_split_031.html)
     * Chapter 8 Spring Microservices with Spring Cloud
-         * https://www.pluralsight.com/courses/spring-cloud-fundamentals
-         * https://learning.oreilly.com/videos/building-microservices-with/9781491977101
-         * https://learning.oreilly.com/videos/master-microservices-with/9781789132779
+         * [Spring Cloud Fundamentals ](https://www.pluralsight.com/courses/spring-cloud-fundamentals)
+         * [Building Microservices with Spring ](https://learning.oreilly.com/videos/building-microservices-with/9781491977101)
+         * [Master Microservices with Spring Boot and Spring Cloud](https://learning.oreilly.com/videos/master-microservices-with/9781789132779)
 * Videos
      * [Spring Framework Interview Guide - 200+ Questions and Answers](https://learning.oreilly.com/videos/spring-framework-interview/9781788992909)
      * [What’s New in Spring 5](https://www.pluralsight.com/courses/whats-new-spring-5)
