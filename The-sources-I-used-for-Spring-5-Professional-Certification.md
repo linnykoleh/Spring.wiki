@@ -31,9 +31,9 @@
          * https://learning.oreilly.com/videos/building-microservices-with/9781491977101
          * https://learning.oreilly.com/videos/master-microservices-with/9781789132779
 * Videos
-     * https://learning.oreilly.com/videos/spring-framework-interview/9781788992909
-     * https://www.pluralsight.com/courses/whats-new-spring-5
-     * https://www.youtube.com/watch?v=BmBr5diz8WA&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=3&t=1s
-     * https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s
+     * [Spring Framework Interview Guide - 200+ Questions and Answers](https://learning.oreilly.com/videos/spring-framework-interview/9781788992909)
+     * [What’s New in Spring 5](https://www.pluralsight.com/courses/whats-new-spring-5)
+     * [Spring-потрошитель 1](https://www.youtube.com/watch?v=BmBr5diz8WA&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=3&t=1s)
+     * [Spring-потрошитель 2](https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s)
 
    
