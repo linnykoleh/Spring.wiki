@@ -7,12 +7,10 @@
          * https://www.pluralsight.com/courses/effective-testing-with-spring
     * Chapter 4 Aspect Oriented Programming
          * https://app.pluralsight.com/library/courses/aspect-oriented-programming-spring-aspectj/table-of-contents
-    * Chapter 5 
-         * Data Access
-             * https://www.pluralsight.com/courses/building-applications-spring-jdbc
-         * Data JPA
-             * https://www.pluralsight.com/courses/spring-data-jpa-getting-started  
-             * https://learning.oreilly.com/videos/spring-data-for/9781771375924   
+    * Chapter 5 Data Access
+         * https://www.pluralsight.com/courses/building-applications-spring-jdbc
+         * https://www.pluralsight.com/courses/spring-data-jpa-getting-started  
+         * https://learning.oreilly.com/videos/spring-data-for/9781771375924   
     * Chapter 6 
          * Spring Web
              * https://www.pluralsight.com/courses/architecting-web-applications-spring
@@ -26,13 +24,12 @@
              * https://www.pluralsight.com/courses/microservices-architecture
              * https://www.pluralsight.com/courses/spring-boot-first-application
              * https://www.pluralsight.com/courses/spring-boot-efficient-development-configuration-deployment
-    * Chapter 7 
+    * Chapter 7 Spring Advanced Topics
          * https://learning.oreilly.com/library/view/spring-in-action/9781617291203/kindle_split_031.html
     * Chapter 8 Spring Microservices with Spring Cloud
          * https://www.pluralsight.com/courses/spring-cloud-fundamentals
          * https://learning.oreilly.com/videos/building-microservices-with/9781491977101
          * https://learning.oreilly.com/videos/master-microservices-with/9781789132779
-
 * Videos
      * https://learning.oreilly.com/videos/spring-framework-interview/9781788992909
      * https://www.pluralsight.com/courses/whats-new-spring-5
