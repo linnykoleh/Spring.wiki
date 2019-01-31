@@ -38,6 +38,14 @@
      * [Spring-потрошитель 1](https://www.youtube.com/watch?v=BmBr5diz8WA&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=3&t=1s)
      * [Spring-потрошитель 2](https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s)
 
+* **Articles/Notes**
+     * [Core-Spring-5.0-Certification-Study-Guide](https://github.com/LinnykOleh/Spring/blob/master/Core-Spring-5.0-Certification-Study-Guide.pdf)
+     * [Spring Framework Notes For Professionals](https://github.com/LinnykOleh/Spring/blob/master/SpringFrameworkNotesForProfessionals.pdf)
+     * [Spring 3 Certification Study Notes](https://github.com/LinnykOleh/Spring/blob/master/Spring_3_Certification_Study_Notes.pdf)
+     * [Core Spring 4.3 student handout](https://github.com/LinnykOleh/Spring/blob/master/core-spring-4.3.b-RELEASE-student-handout.pdf)
+     * [Core Spring 4.3 labdocs](https://github.com/LinnykOleh/Spring/blob/master/core-spring-4.3.b.RELEASE-labdocs.pdf)
+     * [Spring Certification 4.2 mock exam antoine](https://github.com/LinnykOleh/Spring/blob/master/spring-certification-4_2-mock-exam-antoine.pdf)
+
 * **Free online mock tests**  
      * [Spring Core 4.2 Certification](http://javaetmoi.com/2016/01/spring-core-4-2-certification-mock-exam/)
      * [Тест знаний Spring Framework - Основы](http://www.quizful.net/test/spring-core-basics)
@@ -45,4 +53,4 @@
      * [Spring Online Test](https://www.tutorialspoint.com/spring/spring_online_test.htm)
    
 * **Online mock tests: 20$**
-     * [certification-questions.com Spring Core Professional v5.0](https://www.certification-questions.com/spring-exam/core-professional-v5.0-dumps.html)
+     * [Spring Core Professional v5.0 certification-questions.com](https://www.certification-questions.com/spring-exam/core-professional-v5.0-dumps.html)
