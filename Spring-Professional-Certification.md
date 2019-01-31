@@ -38,9 +38,11 @@
      * [Spring-потрошитель 1](https://www.youtube.com/watch?v=BmBr5diz8WA&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=3&t=1s)
      * [Spring-потрошитель 2](https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s)
 
-* **Free online tests**  
+* **Free online mock tests**  
      * [Spring Core 4.2 Certification](http://javaetmoi.com/2016/01/spring-core-4-2-certification-mock-exam/)
      * [Тест знаний Spring Framework - Основы](http://www.quizful.net/test/spring-core-basics)
      * [Тест знаний Spring Framework - Средний уровень](http://www.quizful.net/test/spring-framework-middle)
      * [Spring Online Test](https://www.tutorialspoint.com/spring/spring_online_test.htm)
    
+* **Online mock tests: 20$**
+     * [certification-questions.com Spring Core Professional v5.0](https://www.certification-questions.com/spring-exam/core-professional-v5.0-dumps.html)
