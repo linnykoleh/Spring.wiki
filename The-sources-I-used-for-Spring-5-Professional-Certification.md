@@ -1,15 +1,15 @@
 * [https://pivotal.io/training/certification](https://pivotal.io/training/certification)
 * Book: [Pivotal Certified Professional Spring Developer Exam](https://www.amazon.com/Pivotal-Certified-Professional-Spring-Developer-ebook/dp/B01MS0JSML)
     * Chapter 2 Bean LifeCycle and Configuration
-         * https://www.pluralsight.com/courses/spring-fundamentals
-         * https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t
+         * [Spring Fundamentals ](https://www.pluralsight.com/courses/spring-fundamentals)
+         * [Ткач Spring Framework - The Basics](https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t)
     * Chapter 3 Testing Spring Applications
-         * https://www.pluralsight.com/courses/effective-testing-with-spring
+         * [Effective Automated Testing with Spring](https://www.pluralsight.com/courses/effective-testing-with-spring)
     * Chapter 4 Aspect Oriented Programming
-         * https://app.pluralsight.com/library/courses/aspect-oriented-programming-spring-aspectj/table-of-contents
+         * [Aspect Oriented Programming (AOP) using Spring AOP and AspectJ](https://app.pluralsight.com/library/courses/aspect-oriented-programming-spring-aspectj/table-of-contents)
     * Chapter 5 Data Access
-         * https://www.pluralsight.com/courses/building-applications-spring-jdbc
-         * https://www.pluralsight.com/courses/spring-data-jpa-getting-started  
+         * [Building Applications Using Spring JDBC](https://www.pluralsight.com/courses/building-applications-spring-jdbc)
+         * [Getting Started with Spring Data JPA](https://www.pluralsight.com/courses/spring-data-jpa-getting-started)  
          * https://learning.oreilly.com/videos/spring-data-for/9781771375924   
     * Chapter 6 
          * Spring Web
