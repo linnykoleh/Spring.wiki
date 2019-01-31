@@ -1,6 +1,8 @@
 ## The sources I used for Spring 5 Professional Certification
+
 * [Pivotal Certified Professional Spring Developer](https://pivotal.io/training/certification)
-* **Chapter from the book per video course**: [Pivotal Certified Professional Spring Developer Exam](https://www.amazon.com/Pivotal-Certified-Professional-Spring-Developer-ebook/dp/B01MS0JSML)
+
+* **Book**: [Pivotal Certified Professional Spring Developer Exam](https://www.amazon.com/Pivotal-Certified-Professional-Spring-Developer-ebook/dp/B01MS0JSML)
     * Chapter 2 Bean LifeCycle and Configuration
          * [Spring Fundamentals ](https://www.pluralsight.com/courses/spring-fundamentals)
          * [Ткач Spring Framework - The Basics](https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t)
