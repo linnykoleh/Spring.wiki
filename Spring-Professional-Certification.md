@@ -1,6 +1,6 @@
 ## The sources I used for Spring 5 Professional Certification
-* [https://pivotal.io/training/certification](https://pivotal.io/training/certification)
-* Book: [Pivotal Certified Professional Spring Developer Exam](https://www.amazon.com/Pivotal-Certified-Professional-Spring-Developer-ebook/dp/B01MS0JSML)
+* [Pivotal Certified Professional Spring Developer](https://pivotal.io/training/certification)
+* **Chapter from the book per video course**: [Pivotal Certified Professional Spring Developer Exam](https://www.amazon.com/Pivotal-Certified-Professional-Spring-Developer-ebook/dp/B01MS0JSML)
     * Chapter 2 Bean LifeCycle and Configuration
          * [Spring Fundamentals ](https://www.pluralsight.com/courses/spring-fundamentals)
          * [Ткач Spring Framework - The Basics](https://www.youtube.com/playlist?list=PL6jg6AGdCNaWF-sUH2QDudBRXo54zuN1t)
@@ -31,10 +31,16 @@
          * [Spring Cloud Fundamentals ](https://www.pluralsight.com/courses/spring-cloud-fundamentals)
          * [Building Microservices with Spring ](https://learning.oreilly.com/videos/building-microservices-with/9781491977101)
          * [Master Microservices with Spring Boot and Spring Cloud](https://learning.oreilly.com/videos/master-microservices-with/9781789132779)
-* Videos
+
+* **Videos**
      * [Spring Framework Interview Guide - 200+ Questions and Answers](https://learning.oreilly.com/videos/spring-framework-interview/9781788992909)
      * [What’s New in Spring 5](https://www.pluralsight.com/courses/whats-new-spring-5)
      * [Spring-потрошитель 1](https://www.youtube.com/watch?v=BmBr5diz8WA&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=3&t=1s)
      * [Spring-потрошитель 2](https://www.youtube.com/watch?v=cou_qomYLNU&list=PLM6KIGCdxNrBr2jWFefkdVG3AK0zNrGeO&index=2&t=3623s)
 
+* **Free online tests**  
+     * [Spring Core 4.2 Certification](http://javaetmoi.com/2016/01/spring-core-4-2-certification-mock-exam/)
+     * [Тест знаний Spring Framework - Основы](http://www.quizful.net/test/spring-core-basics)
+     * [Тест знаний Spring Framework - Средний уровень](http://www.quizful.net/test/spring-framework-middle)
+     * [Spring Online Test](https://www.tutorialspoint.com/spring/spring_online_test.htm)
    
