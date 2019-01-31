@@ -10,15 +10,15 @@
     * Chapter 5 Data Access
          * [Building Applications Using Spring JDBC](https://www.pluralsight.com/courses/building-applications-spring-jdbc)
          * [Getting Started with Spring Data JPA](https://www.pluralsight.com/courses/spring-data-jpa-getting-started)  
-         * https://learning.oreilly.com/videos/spring-data-for/9781771375924   
+         * [Spring Data for Java Developers](https://learning.oreilly.com/videos/spring-data-for/9781771375924)   
     * Chapter 6 
          * Spring Web
-             * https://www.pluralsight.com/courses/architecting-web-applications-spring
-             * https://www.pluralsight.com/courses/spring-mvc4-introduction
-             * https://www.pluralsight.com/courses/build-web-app-spring-mvc-hibernate-bootstrap-rest-service
+             * [Architecting Web Applications with Spring](https://www.pluralsight.com/courses/architecting-web-applications-spring)
+             * [Introduction to Spring MVC 4](https://www.pluralsight.com/courses/spring-mvc4-introduction)
+             * [12 Creating REST Services](https://www.pluralsight.com/courses/build-web-app-spring-mvc-hibernate-bootstrap-rest-service)
          * Spring Security 
-             * https://www.safaribooksonline.com/videos/secure-your-spring-based/9781787289123/
-             * https://learning.oreilly.com/videos/spring-security/9780135415054/
+             * [Secure Your Spring-Based Applications](https://www.safaribooksonline.com/videos/secure-your-spring-based/9781787289123/)
+             * [Spring Security Josh Long / Robert Winch](https://learning.oreilly.com/videos/spring-security/9780135415054/)
          * Spring Boot
              * https://www.pluralsight.com/courses/microservices-big-picture
              * https://www.pluralsight.com/courses/microservices-architecture
